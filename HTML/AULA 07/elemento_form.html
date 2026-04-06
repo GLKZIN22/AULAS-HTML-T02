@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>elemento form</title>
+</head>
+<body>
+    <h3>Cadastro de alunos</h3>
+    <form action="gabkuffel@gmail.com">
+        <!--entrada do usuario-->
+            <label for="nome_usuario">Nome:</label>
+
+            <input type="text" name="name_user" id="nome_usuario" required>
+            <br><br>
+            <label for="contato">telefone:</label>
+            <input type="number" name="telefone" id="contato">
+            <br><br>
+            <label for="Email">Email:</label>
+            <input type="email" name="email_usuario" id="email">
+            <br><br>
+            <label for="Senha">Senha:</label>
+            <input type="password" name="Senha" id="Senha">
+            <br><br>
+            <label for="idade">informe sua data de nascimento</label>
+            <input type="date" name="" id="">
+            <br><br>
+            <h4>informações do cursos</h4>
+            <label for="">indicação do caps:</label>
+            <br>
+            <label for="">sim</label>
+            <input type="radio" name="caps" id="sim">
+            <br>
+             <label for="">não</label>
+            <input type="radio" name="caps" id="não">
+            <br><br>            
+            
+            <p>qual o turno:</p>
+            <input type="checkbox" name="turno1" id="manhã">
+            <label for="manhã">manhã</label>
+            <br>
+            <input type="checkbox" name="turno2" id="tarde">
+            <label for="tarde">tarde</label>
+            <br>
+            <input type="checkbox" name="turno3" id="noturno">
+            <label for="noite">noturno</label>
+            <br><br>
+            <p>Unidades do IOS:</p>
+            <select name="poa" id="poa">
+                <option value="#" hidden >poa</option>
+                <option value="saoleopoldo">são leopoldo</option>
+                <option value="centrodepoa">centro de poa </option>
+                <option value="tramandai">tramandai</option>
+                <option value="viamao">viamão</option>
+            </select><br><br>
+            <label for="feedback">feedback</label><br>
+            <textarea name="feedback" id="feedback" placeholder="deixe sua opinião" cols="30" rows="10" minlength="1000" maxlength="2000"></textarea>
+            
+            <br><br>  
+            <input type="submit" value="salvar">
+            <br><br>
+    </form>
+    
+</body>
+</html>

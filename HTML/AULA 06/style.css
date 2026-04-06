@@ -1,0 +1,12 @@
+body{
+    background-color: chartreuse;
+}
+
+h1 {
+    color: aqua;
+    background-color: blueviolet;
+}
+p{
+    text-align: center;
+    font-family: "Faster One", system-ui;
+}
